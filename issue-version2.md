@@ -4,13 +4,13 @@
 - 项目概述：  
 Bullet Journal（简称 BuJo® ）是一种手账记录法，概念由纽约设计师 Ryder Carroll 提出。  
 它的特点在于只用一句话记录想法，并用独特的符号系统进行分类。
-/Users/shippo/Desktop/bullet-journal-compressor.jpg
 不像传统的手账和笔记应用有那么多的条条框框，BuJo® 非常随性。   
 待办、清单、灵感、记事……无论什么类型的笔记，都能轻松容纳，毫无负担。  
 我们想做出 BuJo® 的微信版和网页版，让它变得更加强大：  
 你只需要抓住片刻的灵感，再附上一个小小的符号，剩下的整理、归类、提醒等等麻烦事儿就交给我们吧～  
 Seize your moment, just one shot.  
 这就是我们的一句话笔记：灵活，轻便，简简单单。  
+![bullet](http://www.canadianbusiness.com/wp-content/uploads/2015/07/bullet-journal-compressor.jpg)
 
 - 适用人群：
 创意工作者，极简主义者，还有亲爱的懒癌患者～
