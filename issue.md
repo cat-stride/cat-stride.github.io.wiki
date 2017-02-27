@@ -23,32 +23,32 @@ BuJo®是一种笔记方法，由纽约设计师 Ryder Carroll 所创，是一�
 
 团队成员介绍 共五人： @gogu @simpleowen @shippo @_Tan @sardine2
 
-@gogu
-分工：项目基础设施管理；码代码；
-在微信群中的昵称：gogu
-GitHub:https://github.com/gogu
-现役前端程序员，转换 python 技术栈中
-
-@simpleowen
-分工：队长；码代码，
-在微信群中的昵称：大猫黄
-GitHub:https://github.com/simpleowen
-现役PB工程师，漫游Python中
-
-@shippo
-分工：码代码，写文案，观察员 σ`∀´)σ
-在微信群中的昵称：shippo
-GitHub:https://github.com/shippomiru
-现役心理学研究僧，角色转换中，新鲜好玩儿的我都喜欢～
-
-@_Tan
-分工：产品
-在微信群中的昵称:_Tan(O_O)
-GitHub : tyfff
-个人简介:编程小白，学习python遇到很多困难，还在泥沼中挣扎...不过会尽力坚持。在大作业里的跟着各位大神所有的经历都可以作为学习，对此非常期待:)
-
-@sardine2
-分工：产品，项目过程一切记录；
-在微信群中的昵称：沙丁
-GitHub 用户名，仓库/GitBook 链接gitbook github ID ：sardine2
-个人简介:学习python课程过程这一个多月，作为编程小白踩了无数坑给自己埋了无数雷，虽然有过迷茫和焦虑，但逐渐摸索到编程的乐趣，希望能通过这次大作业体验一个项目从构思到最终成型的过程，进一步巩固知识，学习大家的编程思维，最主要的是跟着学霸编程感觉太好啦！
+@gogu   
+分工：项目基础设施管理；码代码；   
+在微信群中的昵称：gogu   
+GitHub:https://github.com/gogu   
+现役前端程序员，转换 python 技术栈中   
+   
+@simpleowen   
+分工：队长；码代码;   
+在微信群中的昵称：大猫黄   
+GitHub:https://github.com/simpleowen   
+现役PB工程师，漫游Python中   
+   
+@shippo   
+分工：码代码，写文案，观察员 σ`∀´)σ   
+在微信群中的昵称：shippo   
+GitHub:https://github.com/shippomiru   
+现役心理学研究僧，角色转换中，新鲜好玩儿的我都喜欢～   
+   
+@_Tan   
+分工：产品   
+在微信群中的昵称:_Tan(O_O)   
+GitHub : tyfff   
+个人简介:编程小白，学习python遇到很多困难，还在泥沼中挣扎...不过会尽力坚持。在大作业里的跟着各位大神所有的经历都可以作为学习，对此非常期待:)   
+   
+@sardine2   
+分工：产品，项目过程一切记录；   
+在微信群中的昵称：沙丁   
+GitHub 用户名，仓库/GitBook 链接gitbook github ID ：sardine2   
+个人简介:学习python课程过程这一个多月，作为编程小白踩了无数坑给自己埋了无数雷，虽然有过迷茫和焦虑，但逐渐摸索到编程的乐趣，希望能通过这次大作业体验一个项目从构思到最终成型的过程，进一步巩固知识，学习大家的编程思维，最主要的是跟着学霸编程感觉太好啦！   
