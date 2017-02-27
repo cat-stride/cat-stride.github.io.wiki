@@ -22,7 +22,7 @@ Seize your moment, just one shot.
 
 -------------
 
-**成员介绍**
+**项目成员**
 
 @gogu  
 分工：项目基础设施管理，码代码  
