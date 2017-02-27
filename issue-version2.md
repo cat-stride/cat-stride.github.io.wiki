@@ -10,7 +10,6 @@ Bullet Journal（简称 BuJo® ）是一种手账记录法，概念由纽约设�
 你只需要抓住片刻的灵感，再附上一个小小的符号，剩下的整理、归类、提醒等等麻烦事儿就交给我们吧～  
 Seize your moment, just one shot.  
 这就是我们的一句话笔记：灵活，轻便，简简单单。  
-![bullet](http://www.canadianbusiness.com/wp-content/uploads/2015/07/bullet-journal-compressor.jpg)
 
 - 适用人群：
 创意工作者，极简主义者，还有亲爱的懒癌患者～
@@ -21,6 +20,7 @@ Seize your moment, just one shot.
   - 微信端：
 不需要离开聊天页面就可以随时记录，还有人性化提醒服务哦。
 
+![bullet](http://www.canadianbusiness.com/wp-content/uploads/2015/07/bullet-journal-compressor.jpg)
 -------------
 
 **项目成员**
