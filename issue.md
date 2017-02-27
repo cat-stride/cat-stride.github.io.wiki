@@ -44,7 +44,7 @@ GitHub:https://github.com/shippomiru
 现役心理学研究僧，角色转换中，新鲜好玩儿的我都喜欢～   
    
 @_Tan   
-分工：产品   
+分工：产品，观察员   
 在微信群中的昵称:_Tan(O_O)   
 GitHub : [tyfff](https://github.com/tyfff )   
 个人简介:编程小白，学习python遇到很多困难，还在泥沼中挣扎...不过会尽力坚持。在大作业里的跟着各位大神所有的经历都可以作为学习，对此非常期待:)   
